@@ -7,14 +7,18 @@ e este projeto adere ao [Versionamento Semântico](https://semver.org/lang/pt-BR
 
 ## [Unreleased]
 
-### Changed
-
-- Desktop: `desktop/pyproject.toml` passa a declarar a versão `0.1.2`, a mesma de
-  `desktop/manifest.json` (antes `0.1.0`, herdada do upstream).
+## [0.1.2] - 2026-12-01
 
 ### Added
 
-- Teste `tests/test_versions.py`, que falha se as versões do pyproject e do manifest divergirem.
+- Teste `tests/test_versions.py`, que falha se as versões do pyproject e do manifest divergirem (#10).
+- README: exemplo antes e depois do mascaramento (#9, `cfe0760`).
+
+### Changed
+
+- Desktop: `desktop/pyproject.toml` passa a declarar a versão `0.1.2`, a mesma de
+  `desktop/manifest.json` (antes `0.1.0`, herdada do upstream) (#10, `5100c82`).
+- Desktop: `fastmcp` atualizado de 4.1.6 para 4.1.8 (#11, Dependabot, `a10b6ec`).
 
 ## [0.1.1] - 2026-11-11
 
@@ -91,6 +95,7 @@ Este derivado parte de [pii-tokens](https://github.com/oLucasAguilar/pii-tokens)
   rebaixado** para 0.1.0.
 - Não há `plugin.json` neste repositório.
 
-[Unreleased]: https://github.com/YVTOMAZ/pii-guard-br/compare/v0.1.1...HEAD
+[Unreleased]: https://github.com/YVTOMAZ/pii-guard-br/compare/v0.1.2...HEAD
+[0.1.2]: https://github.com/YVTOMAZ/pii-guard-br/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/YVTOMAZ/pii-guard-br/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/YVTOMAZ/pii-guard-br/releases/tag/v0.1.0
